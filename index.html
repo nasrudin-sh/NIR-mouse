@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NIR Mouse</title>
+    <link rel="icon" type="image/png" href="1.png" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="keranjang.css" />
+    <link rel="stylesheet" href="dune.css" />
+    <link rel="stylesheet" href="bayar.css" />
+    <link rel="stylesheet" href="akun.css" />
+    <link rel="stylesheet" href="login.css" />
+    <link rel="stylesheet" href="profil.css" />
+    <link rel="stylesheet" href="rapi.css" />
+  </head>
+  <body class="intro">
+    <img id="pasir" src="pasir.png" alt="" />
+
+    <nav>
+      <button id="beranda">NIR</button>
+      <span>Koleksi</span>
+      <button id="keranjang">Keranjang <b id="jumlah">0</b></button>
+    </nav>
+    <div id="notif" role="status"></div>
+
+    <main id="panggung"></main>
+
+    <aside id="kartu" aria-live="polite">
+      <button id="tutup" aria-label="Tutup">×</button>
+      <h1 id="nama"></h1>
+      <p>Mouse gaming nirkabel</p>
+      <dl>
+        <div>
+          <dt>Berat</dt>
+          <dd><span id="berat"></span> g</dd>
+        </div>
+        <div>
+          <dt>Sensor</dt>
+          <dd>26K DPI</dd>
+        </div>
+        <div>
+          <dt>Koneksi</dt>
+          <dd>2.4 GHz</dd>
+        </div>
+      </dl>
+      <strong id="harga"></strong>
+      <button id="beli">Tambah ke keranjang</button>
+    </aside>
+
+    <p id="petunjuk">Klik salah satu mouse untuk melihat detail</p>
+    <script src="script.js"></script>
+    <script src="keranjang.js"></script>
+    <script src="dune.js"></script>
+    <script src="bayar.js"></script>
+    <script src="akun.js"></script>
+    <script src="login.js"></script>
+    <script src="profil.js"></script>
+    <script src="rapi.js"></script>
+  </body>
+</html>

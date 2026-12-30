@@ -1,0 +1,21 @@
+#bayarBox { margin: auto; width: min(400px, calc(100% - 24px)); max-height: 92vh; padding: 26px; border: 0; border-radius: 22px;
+  color: #24232b; background: #fff; text-align: center; box-shadow: 0 30px 60px #2a273560; overflow-y: auto; }
+#bayarBox[open] { animation: muncul .4s ease; }
+#bayarBox::backdrop { background: #2a273570; backdrop-filter: blur(5px); }
+@keyframes muncul { from { opacity: 0; translate: 0 30px; } }
+#bayarBox h2 { font-weight: 500; }
+#bayarBox .nominal { font-size: 32px; margin: 6px 0 18px; }
+#bayarBox small { display: block; color: #77748a; margin: 8px 0; }
+.pilihan { display: flex; gap: 12px; }
+.pilihan button { flex: 1; padding: 22px 8px; border-radius: 18px; background: #eceaf1; font-weight: 600; }
+.pilihan button:hover { background: #dedbe8; }
+.utamaBtn { width: 100%; margin-top: 12px; padding: 13px; border-radius: 30px; background: #1d1c22 !important; color: #fff !important; }
+.utamaBtn:disabled { opacity: .35; cursor: default; }
+.lain { margin-top: 12px; color: #77748a !important; font-size: 14px; }
+.qr { position: relative; width: 220px; margin: auto; }
+.qr > svg, .qr > img { display: block; width: 100%; }
+.qr span { position: absolute; top: 50%; left: 50%; translate: -50% -50%; rotate: -20deg; padding: 6px 14px; background: #fff; border: 2px solid #c0283c; color: #c0283c; font-weight: 700; white-space: nowrap; }
+#uang { width: 100%; padding: 12px; font-size: 22px; text-align: center; border: 1px solid #cbc8d6; border-radius: 14px; }
+.cepat { display: flex; gap: 8px; margin: 10px 0; }
+.cepat button { flex: 1; padding: 8px 2px; border-radius: 20px; background: #eceaf1; font-size: 13px; }
+.centang { width: 70px; height: 70px; margin: 0 auto 12px; border-radius: 50%; background: #2f9e6e; color: #fff; font-size: 40px; line-height: 70px; }

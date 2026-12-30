@@ -1,0 +1,6 @@
+#akunBtn img { width: 24px; height: 24px; margin: -5px 0; border-radius: 50%; object-fit: cover; vertical-align: middle; }
+.profil { text-align: center; }
+.profil .avatar { width: 110px; height: 110px; margin: 0 auto 10px; border-radius: 50%; background: #eceaf1; object-fit: cover; display: block; }
+.profil label { display: block; text-align: left; font-size: 13px; color: #77748a; }
+.profil .unggah { display: inline-block; margin-bottom: 16px; color: #6b62c9; font-weight: 600; cursor: pointer; }
+@media print { .profil, #bukaProfil { display: none; } }

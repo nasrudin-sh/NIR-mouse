@@ -1,0 +1,22 @@
+#akunBox.rapi { width: min(480px, calc(100% - 20px)); }
+#akunBox.rapi header { gap: 14px; margin-bottom: 18px; }
+#akunBox.rapi header h2 { font-size: 21px; font-weight: 600; }
+.ava { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; display: grid; place-items: center; background: linear-gradient(135deg, #6b62c9, #1d1c22); color: #fff; font-size: 22px; font-weight: 600; }
+.peran { display: block; font-size: 12px; font-weight: 400; color: #77748a; }
+#akunBox.rapi .tab { gap: 4px; padding: 4px; border-radius: 30px; background: #eceaf1; }
+#akunBox.rapi .tab button { flex: 1; padding: 10px 6px; background: none; white-space: nowrap; font-size: 13px; }
+#akunBox.rapi .tab button.gelap { background: #1d1c22; color: #fff; }
+#akunBox.rapi h3 { margin: 4px 0 12px; font-size: 16px; }
+.ringkas { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 16px; }
+.ringkas div { padding: 14px; border-radius: 18px; background: #f3f2f7; font-size: 12px; color: #77748a; }
+.ringkas b { display: block; margin-top: 4px; font-size: 20px; color: #24232b; }
+.ringkas .utama { grid-column: 1 / -1; background: linear-gradient(135deg, #6b62c9, #2b2740); color: #dcd9f0; }
+.ringkas .utama b { font-size: 30px; color: #fff; }
+.batang { height: 6px; margin-top: 6px; border-radius: 6px; background: #6b62c9; }
+#akunBox.rapi th { color: #77748a; font-weight: 500; }
+.status { display: inline-block; padding: 3px 10px; border-radius: 20px; font-size: 12px; }
+.status.lunas { background: #dff3e9; color: #1e7a52; }
+.status.tunggu { background: #fdf0d5; color: #8a5b00; }
+.aksi { display: flex; gap: 10px; margin-top: 18px; }
+#akunBox.rapi .aksi button { flex: 1; padding: 12px; }
+@media print { .batang, .ava { display: none; } }

@@ -1,0 +1,157 @@
+#akunBox.mode-login {
+  width: min(390px, calc(100% - 20px));
+  padding: 0;
+  background: #fff;
+}
+#akunBox .lg button {
+  background: none;
+}
+.lg .atas {
+  position: relative;
+  height: 220px;
+  background: #b9b4cf;
+}
+.lg .atas svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.lg .judul {
+  position: absolute;
+  left: 24px;
+  bottom: 34px;
+}
+.lg .judul h2 {
+  font-size: 32px;
+  font-weight: 500;
+}
+.lg .x {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 20px;
+}
+.lg form {
+  padding: 0 24px 22px;
+}
+.lg a,
+#akunBox .lg .tautan {
+  color: #6b62c9;
+  padding: 0;
+  font-weight: 600;
+  cursor: pointer;
+}
+#akunBox .lg input {
+  border: 0;
+  border-bottom: 1px solid #d9d6e2;
+  border-radius: 0;
+}
+.lg .lupa {
+  text-align: right;
+  margin-bottom: 14px;
+  font-size: 13px;
+}
+#akunBox .lg .besar {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 13px;
+  border: 1px solid #d9d6e2;
+  font-weight: 600;
+}
+#akunBox .lg .besar.gelap {
+  background: #1d1c22;
+  border-color: #1d1c22;
+  color: #fff;
+}
+.lg .sosial {
+  display: flex;
+  gap: 8px;
+  margin: 8px 0 16px;
+}
+#akunBox .lg .sosial button {
+  flex: 1;
+  border: 1px solid #d9d6e2;
+  border-radius: 14px;
+}
+.lg .bawah {
+  text-align: center;
+  font-size: 14px;
+}
+
+#layar {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  background: #1d1c2299;
+  backdrop-filter: blur(8px);
+  transition:
+    opacity 0.5s,
+    background 0.5s;
+}
+#layar.penuh {
+  background: #e8e5ea;
+}
+.pindai {
+  width: 230px;
+  padding: 24px;
+  border-radius: 30px;
+  background: #1d1c22;
+  color: #fff;
+  text-align: center;
+}
+.pindai svg {
+  width: 140px;
+  margin-bottom: 10px;
+}
+.pindai button {
+  color: #b9b4cf;
+  margin-top: 10px;
+}
+.garis {
+  animation: pindai 1.1s ease-in-out infinite alternate;
+}
+@keyframes pindai {
+  to {
+    transform: translateY(100px);
+  }
+}
+.centangAnim {
+  stroke-dasharray: 320;
+  stroke-dashoffset: 320;
+  animation: tulis 0.7s forwards;
+}
+@keyframes tulis {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+.pusaran {
+  width: min(90vw, 420px);
+  animation: pusar 1.2s cubic-bezier(0.6, 0, 0.8, 0.4) forwards;
+}
+@keyframes pusar {
+  to {
+    rotate: 620deg;
+    scale: 0.05;
+  }
+}
+.logo {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  animation: timbul 0.7s ease;
+}
+.logo svg {
+  display: block;
+  width: 110px;
+  margin-bottom: 14px;
+}
+@keyframes timbul {
+  from {
+    opacity: 0;
+    scale: 0.5;
+  }
+}
